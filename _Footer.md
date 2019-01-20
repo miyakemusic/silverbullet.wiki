@@ -1,0 +1,1 @@
+Exclusive control of Jersey Server
